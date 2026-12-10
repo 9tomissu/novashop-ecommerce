@@ -80,4 +80,4 @@ The project is currently in the planning and initial setup phase.
 
 ## Disclaimer
 
-NovaShop is a personal portfolio project developed for educational purposes. The platform will use sample product data and simulated transactions without processing real payments.
+NovaShop is a personal portfolio project developed for educational purposes. The platform will use sample product data and simulated transactions without processing real payments. 
