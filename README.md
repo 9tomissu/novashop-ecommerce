@@ -63,7 +63,7 @@ The project is currently in the planning and initial setup phase.
 - [x] Requirements analysis
 - [x] Technology stack selection
 - [x] Local repository initialization
-- [ ] GitHub repository setup
+- [x] GitHub repository setup
 - [ ] Frontend development
 - [ ] Database design
 - [ ] Backend development
@@ -71,6 +71,12 @@ The project is currently in the planning and initial setup phase.
 - [ ] Full-stack integration
 - [ ] Testing and security
 - [ ] Deployment and documentation
+
+## Documentation
+
+- [Software Requirements Specification](docs/requirements.md)
+- [Business Rules](docs/business-rules.md)
+- [User Stories and Acceptance Criteria](docs/user-stories.md)
 
 ## Disclaimer
 
