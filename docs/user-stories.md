@@ -121,7 +121,7 @@ Scenario: Failure after inventory update
   And no automatic order recreation occurs as a result of rollback
 ```
 
-## US-004 — View Order History
+## US-004 — View Order History 
 
 **Priority:** Must Have  
 **Related Requirements:** FR-008, FR-014, NFR-002  
