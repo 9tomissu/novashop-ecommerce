@@ -77,7 +77,8 @@ The project is currently in the planning and initial setup phase.
 - [Software Requirements Specification](docs/requirements.md)
 - [Business Rules](docs/business-rules.md)
 - [User Stories and Acceptance Criteria](docs/user-stories.md)
+- [Development Guide](CONTRIBUTING.md)
 
 ## Disclaimer
 
-NovaShop is a personal portfolio project developed for educational purposes. The platform will use sample product data and simulated transactions without processing real payments. 
+NovaShop is a personal portfolio project developed for educational purposes. The platform will use sample product data and simulated transactions without processing real payments.
