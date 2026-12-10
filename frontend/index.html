@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NovaShop electronics and accessories store.">
+
+    <title>NovaShop | Electronics Store</title>
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <a class="brand" href="#home">NovaShop</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+            </ul>
+        </nav>
+
+        <form class="search-form" role="search" method="get">
+            <label for="product-search">
+                Search products
+            </label>
+
+            <input
+                type="search"
+                id="product-search"
+                name="q"
+                placeholder="Search for products..."
+            >
+
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="header-actions">
+            <details>
+                <summary>Account</summary>
+                <p>Account access is currently unavailable.</p>
+            </details>
+
+            <details>
+                <summary>Shopping cart</summary>
+                <p>Your shopping cart is empty.</p>
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Electronics and Accessories</h1>
+            <p>Explore electronics and accessories for work, play, and everyday life.</p>
+            <a href="#products">Shop Featured Products</a>
+        </section>
+
+        <section class="categories-section" id="categories">
+            <h2>Shop by Category</h2>
+
+            <ul class="category-list">
+                <li><a href="#phones-tablets">Phones and Tablets</a></li>
+                <li><a href="#computers-laptops">Computers and Laptops</a></li>
+                <li><a href="#headphones-speakers">Headphones and Speakers</a></li>
+                <li><a href="#wearables">Wearables</a></li>
+                <li><a href="#gaming">Gaming</a></li>
+                <li><a href="#electronics-accessories">Electronics Accessories</a></li>
+            </ul>
+        </section>
+
+        <section class="products-section" id="products">
+            <h2>Featured Products</h2>
+            <p>This static storefront is a demo. Search and cart actions are not implemented yet.</p>
+
+            <div class="product-list">
+                <section class="product-category-group" id="phones-tablets">
+                    <h3>Phones and Tablets</h3>
+                    <article class="product-card" id="product-novatab-10"
+                             data-category="phones-tablets">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaTab 10</h4>
+                        <p class="product-category">Phones and Tablets</p>
+                        <p>A 10-inch tablet with 128 GB of storage for streaming, reading, and everyday browsing.</p>
+                        <p class="product-price"><data value="4990000">4,990,000 VND</data></p>
+                        <p class="stock-status in-stock">In stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaTab 10">
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+
+                <section class="product-category-group" id="computers-laptops">
+                    <h3>Computers and Laptops</h3>
+                    <article class="product-card" id="product-novabook-air-14"
+                             data-category="computers-laptops">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaBook Air 14</h4>
+                        <p class="product-category">Computers and Laptops</p>
+                        <p>A 14-inch laptop with 16 GB of memory and a 512 GB SSD.</p>
+                        <p class="product-price"><data value="15990000">15,990,000 VND</data></p>
+                        <p class="stock-status in-stock">In stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaBook Air 14">
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+
+                <section class="product-category-group" id="headphones-speakers">
+                    <h3>Headphones and Speakers</h3>
+                    <article class="product-card" id="product-novasound-wireless-headphones"
+                             data-category="headphones-speakers">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaSound Wireless Headphones</h4>
+                        <p class="product-category">Headphones and Speakers</p>
+                        <p>Over-ear Bluetooth headphones with active noise cancellation.</p>
+                        <p class="product-price"><data value="1590000">1,590,000 VND</data></p>
+                        <p class="stock-status in-stock">In stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaSound Wireless Headphones">
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+
+                <section class="product-category-group" id="wearables">
+                    <h3>Wearables</h3>
+                    <article class="product-card" id="product-novafit-smartwatch"
+                             data-category="wearables">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaFit Smartwatch</h4>
+                        <p class="product-category">Wearables</p>
+                        <p>Track workouts, daily steps, and heart rate from your wrist.</p>
+                        <p class="product-price"><data value="1290000">1,290,000 VND</data></p>
+                        <p class="stock-status in-stock">In stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaFit Smartwatch">
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+
+                <section class="product-category-group" id="gaming">
+                    <h3>Gaming</h3>
+                    <article class="product-card" id="product-novaplay-wireless-controller"
+                             data-category="gaming">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaPlay Wireless Controller</h4>
+                        <p class="product-category">Gaming</p>
+                        <p>A wireless controller with textured grips and a rechargeable battery.</p>
+                        <p class="product-price"><data value="890000">890,000 VND</data></p>
+                        <p class="stock-status in-stock">In stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaPlay Wireless Controller">
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+
+                <section class="product-category-group" id="electronics-accessories">
+                    <h3>Electronics Accessories</h3>
+                    <article class="product-card" id="product-novalink-7-in-1-usb-c-hub"
+                             data-category="electronics-accessories">
+                        <img class="product-image" src="assets/images/product-placeholder.svg"
+                             alt="" width="320" height="240">
+                        <h4>NovaLink 7-in-1 USB-C Hub</h4>
+                        <p class="product-category">Electronics Accessories</p>
+                        <p>Connect an HDMI display, USB peripherals, and memory cards through one USB-C port.</p>
+                        <p class="product-price"><data value="690000">690,000 VND</data></p>
+                        <p class="stock-status out-of-stock">Out of stock</p>
+                        <button type="button" class="add-to-cart-button"
+                                aria-label="Add to Cart: NovaLink 7-in-1 USB-C Hub" disabled>
+                            Add to Cart
+                        </button>
+                    </article>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>NovaShop is a portfolio project with a sample electronics catalog.</p>
+        <p>&copy; 2026 NovaShop.</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
