@@ -86,4 +86,4 @@ Must requirements define the MVP. Should requirements are planned enhancements a
 - [Business Rules](business-rules.md)
 - [User Stories and Acceptance Criteria](user-stories.md)
 
-This baseline may be revised as design and implementation progress. Changes should be reflected in related rules and tests.
+This baseline may be revised as design and implementation progress. Changes should be reflected in related rules and tests. 
