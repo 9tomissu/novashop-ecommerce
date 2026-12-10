@@ -72,6 +72,28 @@ The project is currently in the planning and initial setup phase.
 - [ ] Testing and security
 - [ ] Deployment and documentation
 
+## Environment Configuration
+
+NovaShop uses environment variables to separate application
+configuration from source code.
+
+Create a local environment configuration file:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Update the values in `.env` according to your local development
+environment.
+
+- `.env.example` provides the configuration template.
+- `.env` contains local configuration and must not be committed.
+- Actual credentials and secrets must not be stored in source code.
+- Frontend configuration must not contain sensitive information.
+
+The configuration template is currently intended for future
+frontend and backend integration.
+
 ## Documentation
 
 - [Software Requirements Specification](docs/requirements.md)
