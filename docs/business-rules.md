@@ -3,7 +3,7 @@
 **Version:** 1.0 (initial baseline)  
 **Status:** Planned — not yet implemented
 
-These rules define the expected business behavior independently of framework-specific implementation. Requirement IDs refer to [Software Requirements Specification](requirements.md).
+These rules define the expected business behavior independently of framework-specific implementation. Requirement IDs refer to [Software Requirements Specification](requirements.md). 
 
 ## 1. Product Management
 
