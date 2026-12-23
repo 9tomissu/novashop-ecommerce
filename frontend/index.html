@@ -15,40 +15,35 @@
 <body id="top">
 
     <header class="site-header">
-        <a class="brand" href="#home">NovaShop</a>
-        <nav class="main-nav" aria-label="Main navigation">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#categories">Categories</a></li>
-                <li><a href="#products">Products</a></li>
-            </ul>
-        </nav>
+        <div class="header-toolbar">
+            <a class="brand" href="#home">NovaShop</a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#products">Products</a></li>
+                </ul>
+            </nav>
 
-        <form class="search-form" role="search" method="get">
-            <label for="product-search">
-                Search products
-            </label>
+            <form class="search-form" role="search" method="get">
+                <label for="product-search">Search products</label>
+                <div class="search-controls">
+                    <input type="search" id="product-search" name="q"
+                           placeholder="Search for products...">
+                    <button type="submit">Search</button>
+                </div>
+            </form>
 
-            <input
-                type="search"
-                id="product-search"
-                name="q"
-                placeholder="Search for products..."
-            >
-
-            <button type="submit">Search</button>
-        </form>
-
-        <div class="header-actions">
-            <details>
-                <summary>Account</summary>
-                <p>Account access is currently unavailable.</p>
-            </details>
-
-            <details>
-                <summary>Shopping cart</summary>
-                <p>Your shopping cart is empty.</p>
-            </details>
+            <div class="header-actions">
+                <details>
+                    <summary>Account</summary>
+                    <p>Account access is currently unavailable.</p>
+                </details>
+                <details>
+                    <summary>Shopping cart</summary>
+                    <p>Your shopping cart is empty.</p>
+                </details>
+            </div>
         </div>
     </header>
 
