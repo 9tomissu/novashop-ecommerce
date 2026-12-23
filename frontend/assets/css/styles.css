@@ -266,11 +266,6 @@ main {
     width: 100%;
     height: auto;
     border-radius: var(--radius-md);
-    margin-bottom: var(--spacing-md);
-}
-
-.product-card h4 {
-    margin-bottom: var(--spacing-sm);
 }
 
 .product-category {
@@ -304,6 +299,7 @@ main {
 
 .add-to-cart-button {
     width: 100%;
+    margin-top: auto;
 }
 
 .search-form button:hover:not(:disabled),
